@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Parking Booking System</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1> Parking Booking System..</h1>
+    <div class="topbar">
+      <span id="noti-pill" class="pill small">Real-time ✅</span>
+      <div id="auth-area"></div>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="row">
+      <div class="card sidebar" id="sidebar">
+        <nav>
+          <a href="#home" data-route="home" class="active">Home</a>
+          <a href="#areas" data-route="areas">Areas</a>
+          <a href="#mybookings" data-route="mybookings">My Bookings</a>
+          <a href="#feedback" data-route="feedback">Feedback</a>
+          <a href="#admin" data-route="admin">Admin</a>
+        </nav>
+
+        <div style="margin-top:12px">
+          <div class="muted">Quick actions</div>
+          <div style="margin-top:10px" class="chips">
+            <button class="btn" id="btn-new-booking">New Booking</button>
+            <button class="btn ghost" id="btn-refresh">Refresh</button>
+            <button class="btn ghost" id="btn-sim-email">Simulate Email</button>
+          </div>
+        </div>
+
+        <hr style="margin:12px 0;border:none;border-top:1px solid #eef4ff" />
+
+        <div class="muted">Notifications</div>
+        <div id="log-area" style="margin-top:10px;max-height:240px;overflow:auto"></div>
+      </div>
+
+      <div class="card main" id="main">
+ 
+
+      </div>
+    </div>
+
+  <div id="modal-root" style="display:none"></div>
+</body>
+<script src="app.js"></script>
+</html>
